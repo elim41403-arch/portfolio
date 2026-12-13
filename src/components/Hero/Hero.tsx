@@ -19,7 +19,7 @@ export function Hero() {
         </a>
         <a
           className="hero__email-link"
-          href={profile.linkedinUrl}
+          href={`mailto:${profile.email}`}
           target="_blank"
           rel="noreferrer"
         >
