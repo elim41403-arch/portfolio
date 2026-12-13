@@ -12,3 +12,8 @@
 
   --border-radius: 8px;
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}

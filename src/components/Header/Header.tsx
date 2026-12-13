@@ -9,7 +9,11 @@ export function Header() {
 
   return (
     <header className="header">
-      <a className="header__brand" href="#home">
+      <a
+        className="header__brand"
+        href="#home"
+        onClick={() => setIsOpen(false)}
+      >
         {profile.name}
       </a>
       <button
@@ -23,18 +27,35 @@ export function Header() {
         <img src={Menu} alt="Menu Button" />
       </button>
       <nav
+        id="header-nav"
         className={isOpen ? "header__nav header__nav_mobile" : "header__nav"}
       >
-        <a className="header__link" href="#home">
+        <a
+          className="header__link"
+          href="#home"
+          onClick={() => setIsOpen(false)}
+        >
           Home
         </a>
-        <a className="header__link" href="#skills">
-          Skills
-        </a>
-        <a className="header__link" href="#projects">
+        <a
+          className="header__link"
+          href="#projects"
+          onClick={() => setIsOpen(false)}
+        >
           Projects
         </a>
-        <a className="header__link" href="#contact">
+        <a
+          className="header__link"
+          href="#skills"
+          onClick={() => setIsOpen(false)}
+        >
+          Skills
+        </a>
+        <a
+          className="header__link"
+          href="#contact"
+          onClick={() => setIsOpen(false)}
+        >
           Contact
         </a>
         {isOpen && <Contact variant="menu" />}

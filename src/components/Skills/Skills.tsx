@@ -3,7 +3,7 @@ import { skills } from "../../data/skills";
 
 export function Skills() {
   return (
-    <section className="skills">
+    <section id="skills" className="skills">
       <h2>Skills</h2>
       <ul className="skills__catagories">
         {skills.map((group) => (

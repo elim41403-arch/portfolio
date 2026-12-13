@@ -14,7 +14,10 @@ export default function Contact({ variant = "page" }: ContactProps) {
   const isMenu = variant === "menu";
 
   return (
-    <section className={`contact${isMenu ? " contact__menu" : ""}`}>
+    <section
+      id={isMenu ? undefined : "contact"}
+      className={`contact${isMenu ? " contact__menu" : ""}`}
+    >
       {!isMenu && (
         <>
           <h2>Get in Touch</h2>

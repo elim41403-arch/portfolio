@@ -3,7 +3,7 @@ import { profile } from "../../data/profile";
 
 export function Hero() {
   return (
-    <section className="hero">
+    <section id="home" className="hero">
       <p className="hero__intro">HI, I'M</p>
       <h1 className="hero__name">{profile.name}</h1>
       <h2>{profile.title}</h2>
