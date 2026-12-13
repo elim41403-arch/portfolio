@@ -6,7 +6,6 @@ import { Skills } from "../Skills/Skills";
 import "./App.css";
 
 function App() {
-  
   return (
     <>
       <Header />
