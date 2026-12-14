@@ -5,7 +5,7 @@ export function Skills() {
   return (
     <section id="skills" className="skills">
       <h2>Skills</h2>
-      <ul className="skills__catagories">
+      <ul className="skills__categories">
         {skills.map((group) => (
           <li key={group.category}>
             {group.category}

@@ -49,7 +49,7 @@ export default function Contact({ variant = "page" }: ContactProps) {
           </li>
           <li>
             <img src={Resume} alt="Resume Icon" className="contact__icon" />
-            <a className="contact__list_resume" href={profile.resume}>
+            <a className="contact__list_resume" href={profile.resume} download>
               Download my resume (PDF)
             </a>
           </li>

@@ -30,7 +30,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           <a href={project.liveUrl} target="_blank" rel="noreferrer">
             <img
               src={Live}
-              alt="Livelink Icon"
+              alt="Live Link"
               className="project-card__link-icon"
             />
             Live
