@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+}
+
+* {
+  font-family: var(--font-family);
+  margin: 0;
+
+  a {
+    text-decoration: none;
+    color: var(--color-text-primary);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero,
+  .projects,
+  .skills,
+  .contact {
+    padding: 60px 20px;
+  }
+}

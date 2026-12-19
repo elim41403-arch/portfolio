@@ -1,0 +1,19 @@
+:root {
+  --color-text-primary: #121212;
+  --color-text-secondary: #808080;
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #c5e0fc;
+  --color-blue: #3f96f3;
+  --color-hover-secondary: #c5e0fc;
+
+  --font-family: Inter, sans-serif;
+  --font-size: 18px;
+  --font-weight: 400;
+
+  --border-radius: 8px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
